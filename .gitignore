@@ -1,0 +1,18 @@
+# Sensitive local profiles (NEVER commit credentials!)
+auth_profiles/
+*.bin
+*.bak
+*.tmp
+oauth_creds.json
+google_accounts.json
+
+# Build output
+dist/
+tests/bin/
+obj/
+bin/
+
+# Environments & IDEs
+.vscode/
+.idea/
+.vs/
